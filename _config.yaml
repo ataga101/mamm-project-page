@@ -1,0 +1,4 @@
+title: mamm-project-page
+url: "https://ataga101.github.io"
+plugins:
+  - jekyll-sitemap
