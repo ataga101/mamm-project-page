@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css"> 
+  <link rel="stylesheet" href="./static/css/index.css">  
   
   <link rel="icon" href="./static/images/favicon.svg">
 
@@ -25,9 +25,8 @@
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script src="./static/js/bulma-carousel.min.js"></script>
   <script src="./static/js/bulma-slider.min.js"></script>
-  <script defer src="./static/js/index.js"></script> 
+  <script defer src="./static/js/index.js"></script>  
   <meta name="google-site-verification" content="ZRSuCRs6CG2oWQPljc5DWhoGdpOBegHDo08obMLSRh8" />
-  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9E4ZHBQ9B1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -36,6 +35,29 @@
   
     gtag('config', 'G-9E4ZHBQ9B1');
   </script>
+
+  <style>
+    #animated-text-container {
+      display: inline-block;
+      position: relative;
+      height: 1.25em; 
+      overflow: hidden;
+      vertical-align: text-bottom;
+      min-width: 120px; /* 例: 180px に変更。必要に応じて調整してください。 */
+      text-align: left;
+    }
+
+    .animated-text-item {
+      display: block;
+      position: absolute;
+      width: 100%;
+      left: 0;
+      top: 0;
+      transition: transform 0.5s ease-in-out;
+      color: inherit; /* Inherit color from parent h2 */
+      font-weight: inherit; /* Inherit font-weight from parent h2 */
+    }
+  </style>
 </head>
 <body>
 
@@ -45,7 +67,9 @@
       <div class="columns is-centered">
         <div class="column has-text-centered">
           <h1 class="title is-1 publication-title">MAMM: Motion Control via Metric-Aligning Motion Matching</h1>
-          <h2 class="subtitle is-4 publication-authors" style="margin-top: 0.5rem;">Control motion by any temporal sequences, without training or large datasets.</h2>
+          <h2 class="subtitle is-4 publication-authors" style="margin-top: 0.5rem;">
+            Control motion by <i><span id="animated-text-container"></span></i><br>without training, annotations or large datasets
+          </h2>
           <h2 class="subtitle is-5 publication-authors">Naoki Agata<sup>1</sup>, Takeo Igarashi<sup>1</sup></h2>
           <h2 class="subtitle is-5 publication-authors">The University of Tokyo<sup>1</sup></h2>
           <h2 class="subtitle is-5 publication-authors">SIGGRAPH 2025</h2>
@@ -79,7 +103,6 @@
                 </span>
               </div>
             </div>
-
           </div>
         </div>
       </div>
@@ -91,7 +114,7 @@
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered">Video</h2>
       <div class="video-container" style="text-align:center;">
-         <iframe src="https://www.youtube.com/embed/qHXlP_yUw1A?si=n185QWe3E53GuBVr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/qHXlP_yUw1A?si=n185QWe3E53GuBVr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
   </div>
@@ -128,7 +151,7 @@
       <p>Control periodicity and style via 1D waveforms (sine, square, center-alternating) to generate diverse motion.</p>
     </div>
     <div class="video-container" style="margin-top: 1rem;text-align:center;">
-      <iframe loading="lazy"  src="https://www.youtube.com/embed/UJzLKwvxRIU?si=CBYQfqDHWL-sULIm&autoplay=0&mute=1&loop=1&playlist=UJzLKwvxRIU&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/UJzLKwvxRIU?si=CBYQfqDHWL-sULIm&autoplay=0&mute=1&loop=1&playlist=UJzLKwvxRIU&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -140,7 +163,7 @@
      <p>Draw 2D curves to specify motion trajectories. Soft and hard keyframes allow fine-grained control.</p>
     </div>
     <div class="video-container" style="margin-top: 1rem;text-align:center;">
-      <iframe loading="lazy"  src="https://www.youtube.com/embed/VX2vAd6I8IQ?si=oSSH2GaQmTdBjI3q&autoplay=0&mute=1&loop=1&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/VX2vAd6I8IQ?si=oSSH2GaQmTdBjI3q&autoplay=0&mute=1&loop=1&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -152,7 +175,7 @@
       <p>Align motions using segmentation labels as one-hot vectors—no precomputed annotations required.</p>
     </div>
     <div class="video-container" style="margin-top: 1rem;text-align:center;">
-      <iframe loading="lazy"  src="https://www.youtube.com/embed/pUAjo5pmwGg?si=XqP-DHlsHUdH9XhN&autoplay=0&mute=1&loop=1&playlist=pUAjo5pmwGg&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/pUAjo5pmwGg?si=XqP-DHlsHUdH9XhN&autoplay=0&mute=1&loop=1&playlist=pUAjo5pmwGg&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -164,7 +187,7 @@
       <p>Cross-skeletal alignment enables direct mapping between different motion styles and skeletons.</p>
     </div>
     <div class="video-container" style="margin-top: 1rem;text-align:center;">
-      <iframe loading="lazy"  src="https://www.youtube.com/embed/T628_WdhM7g?si=zXpPHfcxtx14Inbl&autoplay=0&mute=1&loop=1&playlist=T628_WdhM7g&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe loading="lazy"   src="https://www.youtube.com/embed/T628_WdhM7g?si=zXpPHfcxtx14Inbl&autoplay=0&mute=1&loop=1&playlist=T628_WdhM7g&enablejsapi=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -184,7 +207,7 @@
     <div class="column has-text-centered">
       <h3 class="subtitle">Speech-driven Gestures</h3>
       <div class="video-container">
-        <iframe loading="lazy"  src="https://www.youtube.com/embed/sIwUiX_u0TI?si=hP5mus7s5AAZC1fW&autoplay=0&mute=0&loop=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe loading="lazy"   src="https://www.youtube.com/embed/sIwUiX_u0TI?si=hP5mus7s5AAZC1fW&autoplay=0&mute=0&loop=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
   </div>
@@ -231,7 +254,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // document.getElementById('paper-link').href = "YOUR_ACTUAL_PAPER_LINK";
   // document.getElementById('code-link').href = "YOUR_ACTUAL_CODE_LINK";
 
-
   // YouTube IFrame Player API for scroll-triggered play/pause
   var tag = document.createElement('script');
   tag.src = "https://www.youtube.com/iframe_api";
@@ -243,30 +265,15 @@ document.addEventListener('DOMContentLoaded', () => {
   window.onYouTubeIframeAPIReady = function() {
     var iframes = document.querySelectorAll('iframe[src*="youtube.com/embed"]');
     iframes.forEach(function(iframe_el, index) {
-      // Ensure each iframe has a unique ID
       if (!iframe_el.id) {
         iframe_el.id = 'youtube-player-' + index;
       }
       
-      // Modify src to remove autoplay=1 if present, as API will handle it
-      // let currentSrc = iframe_el.src;
-      // currentSrc = currentSrc.replace('&autoplay=1', '').replace('?autoplay=1', '?');
-      // iframe_el.src = currentSrc;
-
-
       players[iframe_el.id] = new YT.Player(iframe_el.id, {
         events: {
           'onReady': function(event) {
-            // Mute the player to allow autoplay policies
             event.target.mute();
-            // Loop functionality is handled by playlist in src URL, or can be done via API:
-            // event.target.setLoop(true); // if playlist is not used in src
-            
-            // Check if this is the main teaser video to autoplay it initially if visible
-            // For other videos, they will play on scroll.
-            // The IntersectionObserver will handle play/pause for all videos.
              if (iframe_el.closest('.teaser')) {
-                // Check if visible before playing, or let observer handle
              }
           }
         }
@@ -284,18 +291,73 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         }
       });
-    }, { threshold: 0.5 }); // Play when 50% of the video is visible
+    }, { threshold: 0.5 }); 
 
-    // Observe all YouTube iframes
     for (var playerId in players) {
         if (players.hasOwnProperty(playerId)) {
             var iframeToObserve = document.getElementById(playerId);
             if (iframeToObserve) {
-                 videoObserver.observe(iframeToObserve);
+                  videoObserver.observe(iframeToObserve);
             }
         }
     }
   };
+
+  // --- Added for text animation ---
+  function startTextAnimation() {
+    const container = document.getElementById('animated-text-container');
+    if (!container) {
+      console.error('Animated text container not found!');
+      return;
+    }
+
+    const words = ['sketch', 'music', 'waveform', 'speech', 'labels', 'motion', '???'];
+    let currentWordIndex = 0;
+    const scrollInterval = 2000; // 3 seconds
+
+    function createSpan(text, initialY) {
+      const span = document.createElement('span');
+      span.textContent = `${text}`; // Format the text as e.g., ['sketch']
+      span.classList.add('animated-text-item');
+      span.style.transform = `translateY(${initialY}%)`;
+      return span;
+    }
+
+    // Initial setup
+    const initialSpan = createSpan(words[currentWordIndex], 0); // Start in view
+    container.appendChild(initialSpan);
+    currentWordIndex = (currentWordIndex + 1) % words.length;
+
+    setInterval(() => {
+      const oldSpan = container.querySelector('.animated-text-item:first-child');
+      const newSpan = createSpan(words[currentWordIndex], 100); // New span starts from bottom
+      container.appendChild(newSpan);
+
+      // Animate new span in (to translateY(0))
+      // Use requestAnimationFrame to ensure styles are applied before transition starts
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          newSpan.style.transform = 'translateY(0)';
+        });
+      });
+
+      // Animate old span out (to translateY(-100%))
+      if (oldSpan) {
+        oldSpan.style.transform = 'translateY(-100%)';
+        // Remove old span after transition completes
+        oldSpan.addEventListener('transitionend', () => {
+          if (oldSpan.parentElement === container) {
+            container.removeChild(oldSpan);
+          }
+        }, { once: true });
+      }
+
+      currentWordIndex = (currentWordIndex + 1) % words.length;
+    }, scrollInterval);
+  }
+
+  startTextAnimation(); // Initialize the text animation
+  // --- End of text animation script ---
 });
 </script>
 
